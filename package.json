@@ -1,0 +1,20 @@
+{
+  "name": "nextjs-saas-turnstile-starter",
+  "version": "1.0.0",
+  "description": "Production Security & Auth Core for Next.js 15 SaaS: Cloudflare Turnstile Verification, RBAC Permissions, Rate Limiter, Security Headers & Audit Logger",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/saas.test.ts"
+  },
+  "keywords": ["nextjs", "saas", "turnstile", "cloudflare", "rbac", "auth", "rate-limit", "security", "typescript", "starter"],
+  "author": "Mehmet Hilmi Özkan <https://mehmethilmiozkan.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": { "node": ">=20.0.0" }
+}
