@@ -21,3 +21,8 @@ npm run typecheck
 npm test
 ```
 
+---
+
+## Müşteri girişli site ve yönetim paneli
+
+Müşterilerinizin giriş yaptığı veya ekibinizin bir panelden siteyi yönettiği bir web sitesi yaptırmak istiyorsanız bu depo, giriş ve yetkilendirme bölümüne teknik bir örnek. Hazır bir kurumsal site teması değil. [Kurumsal web sitesi ve özel yazılım](https://mehmethilmiozkan.com/tr/hizmetler/web-yazilim) sayfasında işin kapsamını görebilirsiniz.
